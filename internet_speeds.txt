@@ -1,0 +1,4 @@
+Barangay: lumbo | Provider: PLDT | Speed: 75.0 Mbps | Status: Fast
+Barangay: poblacion | Provider: TM | Speed: 60.0 Mbps | Status: Fast
+Barangay: Dagumbaan | Provider: Smart | Speed: 95.0 Mbps | Status: Fast
+Barangay: Kuya | Provider: DITO | Speed: 50.0 Mbps | Status: Fast

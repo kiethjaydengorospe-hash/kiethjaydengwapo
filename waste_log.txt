@@ -1,0 +1,5 @@
+Zone: A | Bio: 50.0 | Non-Bio: 30.0 | Recyclable: 20.0 | Total: 100.0 kg
+Zone: A | Bio: 50.0 | Non-Bio: 30.0 | Recyclable: 20.0 | Total: 100.0 kg
+Zone: B | Bio: 80.0 | Non-Bio: 50.0 | Recyclable: 30.0 | Total: 160.0 kg
+Zone: A | Bio: 80.0 | Non-Bio: 60.0 | Recyclable: 10.0 | Total: 150.0 kg
+Zone: D | Bio: 60.0 | Non-Bio: 50.0 | Recyclable: 40.0 | Total: 150.0 kg
